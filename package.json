@@ -2,6 +2,6 @@
   "name": "renovate-repro-49351",
   "private": true,
   "dependencies": {
-    "aws-cdk-lib": "2.50.0"
+    "aws-cdk-lib": "2.180.0"
   }
 }
